@@ -12,7 +12,7 @@ This repository intentionally focuses on architecture, design decisions, and imp
 
 ## Video Demonstration
 
-A full walkthrough of this architecture is available on my Architecture Portfolio YouTube channel (www.youtube.com/@JoshRodriguez-w4l).
+A full walkthrough of this architecture is available on my Architecture Portfolio YouTube channel (https://youtu.be/ISwaBh00o9U).
 
 The video demonstrates:
 
