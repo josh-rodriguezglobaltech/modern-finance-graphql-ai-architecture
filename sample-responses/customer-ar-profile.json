@@ -1,25 +1,37 @@
-query {
-  customer(id: "C1001") {
-    customer_name
-    industry
-    credit_status
-    payment_terms
-    invoices {
-      invoice_number
-      due_date
-      amount
-      status
-    }
-    payments {
-      payment_date
-      amount
-      payment_method
-    }
-    aging {
-      current_amount
-      days_1_30
-      days_31_60
-      total_outstanding
+{
+  "data": {
+    "customer": {
+      "customer_name": "Acme Health Systems",
+      "industry": "Healthcare",
+      "credit_status": "Watch",
+      "payment_terms": "Net 30",
+      "invoices": [
+        {
+          "invoice_number": "AR-10001",
+          "due_date": "2026-05-31",
+          "amount": "8750.00",
+          "status": "Open"
+        },
+        {
+          "invoice_number": "AR-10002",
+          "due_date": "2026-06-15",
+          "amount": "6250.00",
+          "status": "Open"
+        }
+      ],
+      "payments": [
+        {
+          "payment_date": "2026-05-20",
+          "amount": "3000.00",
+          "payment_method": "ACH"
+        }
+      ],
+      "aging": {
+        "current_amount": "2500.00",
+        "days_1_30": "6250.00",
+        "days_31_60": "8750.00",
+        "total_outstanding": "17500.00"
+      }
     }
   }
 }

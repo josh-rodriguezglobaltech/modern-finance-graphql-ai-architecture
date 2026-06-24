@@ -1,0 +1,25 @@
+query {
+  customer(id: "C1001") {
+    customer_name
+    industry
+    credit_status
+    payment_terms
+    invoices {
+      invoice_number
+      due_date
+      amount
+      status
+    }
+    payments {
+      payment_date
+      amount
+      payment_method
+    }
+    aging {
+      current_amount
+      days_1_30
+      days_31_60
+      total_outstanding
+    }
+  }
+}

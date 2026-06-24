@@ -1,11 +1,13 @@
-query {
-  customer(id: "C1001") {
-    customer_name
-    credit_status
-    aging {
-      total_outstanding
-      days_31_60
+{
+  "data": {
+    "customer": {
+      "customer_name": "Acme Health Systems",
+      "credit_status": "Watch",
+      "aging": {
+        "total_outstanding": "17500.00",
+        "days_31_60": "8750.00"
+      },
+      "ar_summary": "Subject: Accounts Receivable Summary for Acme Health Systems - C1001\n\nDear Management,\n\nThis AR summary is provided by Josh, as a review of the current status of our outstanding accounts receivable from Acme Health Systems. As of today, Acme Health Systems has an outstanding balance of $17,500.00 with a high aging risk due to limited payment activity in the last 90 days; recommended next action includes sending a series of follow-up reminders and considering a potential credit limit reduction to mitigate this risk.\n\nBest regards,\nJosh\nAccounts Receivable Analyst"
     }
-    ar_summary
   }
 }
