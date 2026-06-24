@@ -10,6 +10,20 @@ This repository intentionally focuses on architecture, design decisions, and imp
 
 ---
 
+## Video Demonstration
+
+A full walkthrough of this architecture is available on my Architecture Portfolio YouTube channel (www.youtube.com/@JoshRodriguez-w4l).
+
+The video demonstrates:
+
+* REST API patterns
+* GraphQL aggregation
+* AI-assisted AR summaries
+* Production architecture considerations
+* Security and governance concepts
+
+---
+
 ## Business Scenario
 
 Finance teams frequently need information from multiple systems to understand a customer's Accounts Receivable position.
@@ -116,6 +130,20 @@ Benefits:
 * Flexible data retrieval
 * Consumer-defined responses
 * Simplified client orchestration
+
+---
+
+## AI-Assisted AR Summary
+
+The architecture also demonstrates how a locally hosted Large Language Model (LLM) can generate business-facing summaries from operational finance data.
+
+Example output:
+
+![AI Summary](images/graphql-ai-summary.png)
+
+The AI layer consumes customer, invoice, payment, and aging information and generates a concise Accounts Receivable summary for finance analysts.
+
+The AI service acts as an interpretation layer while enterprise data remains the authoritative source of record.
 
 ---
 
