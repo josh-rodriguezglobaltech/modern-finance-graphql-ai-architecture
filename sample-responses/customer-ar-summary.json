@@ -1,0 +1,11 @@
+query {
+  customer(id: "C1001") {
+    customer_name
+    credit_status
+    aging {
+      total_outstanding
+      days_31_60
+    }
+    ar_summary
+  }
+}
